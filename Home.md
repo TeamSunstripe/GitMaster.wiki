@@ -51,9 +51,9 @@ collaborate (see also: git help workflows)
 
 |  項目  |  説明  |
 | ---- | ---- |
-|  fetch  |  Download objects and refs from another repository  |
-|  pull  |  Fetch from and integrate with another repository or a local branch  |
-|  push  |  Update remote refs along with associated objects  |
+|  # fetch  |  Download objects and refs from another repository  |
+|  # pull  |  Fetch from and integrate with another repository or a local branch  |
+|  # push  |  Update remote refs along with associated objects  |
 
 'git help -a' and 'git help -g' list available subcommands and some
 concept guides. See 'git help <command>' or 'git help <concept>'
