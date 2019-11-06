@@ -62,6 +62,7 @@ collaborate (see also: git help workflows)
 'git help -a' and 'git help -g' list available subcommands and some
 concept guides. See 'git help <command>' or 'git help <concept>'
 to read about a specific subcommand or concept.
+
 <style>
 .info {
   background-color:rgba(0,0,255,0.3);
@@ -73,6 +74,7 @@ to read about a specific subcommand or concept.
   background-color:rgba(255,0,0,0.3);
 }
 </style>
+
 <p class="info">**ポイント** ちょっとした情報です。</p>
 <p class="warn">**注意** 気をつけてください</p>
 <p class="alert">**警告** 細心の注意を払ってください</p>
