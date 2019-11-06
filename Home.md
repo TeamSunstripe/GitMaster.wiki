@@ -11,7 +11,7 @@ These are common Git commands used in various situations:
 
 |  項目  |  説明  |
 | ---- | ---- |
-|  help  |  git help  |
+|  **help**  |  git help  |
 
 start a working area (see also: git help tutorial)
 
