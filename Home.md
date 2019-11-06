@@ -62,3 +62,7 @@ to read about a specific subcommand or concept.
 |  項目  |  説明  |
 | ---- | ---- |
 |  help  |  git help  |
+
+<p class="info">**ポイント** ちょっとした情報です。</p>
+<p class="warn">**注意** 気をつけてください</p>
+<p class="alert">**警告** 細心の注意を払ってください</p>
